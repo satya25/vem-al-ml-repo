@@ -1,0 +1,39 @@
+# ============================================================================
+# AI ALCHEMYHUB - House Price Prediction Project
+# ============================================================================
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE / Editor configs
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Model artifacts (future-safe)
+*.pkl
+*.joblib
+*.h5
+
+# Notebook checkpoints (not used)
+.ipynb_checkpoints/

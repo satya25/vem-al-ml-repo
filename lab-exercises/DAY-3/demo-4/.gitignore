@@ -1,0 +1,17 @@
+# Python ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+venv/
+.env
+
+# Jupyter/Panel
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs and Data
+*.log
+data/

@@ -1,0 +1,501 @@
+name,age,department,cgpa,attendance
+Krish Buch,19,Electronics,7.89,80
+Samuel Rastogi,22,Electronics,9.36,70
+Omisha Prabhu,18,AI & ML,8.39,94
+Bina Mitter,22,AI & ML,8.72,83
+Netra Wadhwa,20,Information Science,7.23,98
+Baljiwan Bumb,19,AI & ML,9.45,93
+Mahika Iyer,20,Information Science,8.81,98
+Tanvi Bhalla,19,AI & ML,9.57,84
+Yashvi Barad,21,Information Science,9.21,91
+Ishani Sarkar,20,Electronics,6.57,92
+Raagini Murty,18,Information Science,6.35,72
+Yashoda Nanda,21,Information Science,6.24,89
+Tripti Mukhopadhyay,21,Information Science,9.43,70
+Brijesh Ram,19,AI & ML,8.51,81
+Onkar Sengupta,20,AI & ML,8.07,91
+Ekapad Mistry,22,AI & ML,8.22,96
+Faraj Badami,19,Electronics,6.21,98
+Pavani Brahmbhatt,22,Electronics,7.62,71
+Hemang Korpal,20,Computer Science,7.94,78
+Ucchal Karan,20,Electronics,6.79,70
+Eesha Desai,18,Electronics,6.06,70
+Ekani Kalita,20,Information Science,6.74,91
+Garima Tiwari,22,AI & ML,6.77,79
+Vaishnavi Soni,22,Electronics,6.28,90
+Mitali Chad,18,Computer Science,7.12,93
+Triveni Wason,22,AI & ML,9.23,88
+Harshil Som,20,Electronics,8.97,71
+Hemangini Vora,19,Information Science,8.98,93
+Ekta Amble,21,AI & ML,6.69,77
+Rajata Naidu,20,Information Science,8.31,93
+Ijaya Parekh,22,Electronics,9.82,79
+Quincy Yohannan,22,Electronics,6.53,87
+Ati Subramaniam,18,AI & ML,8.02,96
+Nachiket Hayer,21,Computer Science,6.12,95
+Tanmayi Luthra,21,AI & ML,7.93,99
+Girindra Maharaj,22,Computer Science,8.23,70
+Meghana Seshadri,21,AI & ML,9.88,95
+Prisha Gill,19,Electronics,9.56,81
+Hredhaan Lanka,18,Computer Science,6.37,86
+Umang Bath,22,Electronics,7.94,85
+Isha Master,20,AI & ML,8.93,74
+Amol Andra,18,Computer Science,6.37,86
+Rachita Chaudhari,20,Computer Science,7.17,72
+Divya Lall,22,Electronics,7.85,79
+Yug Edwin,21,Information Science,9.26,78
+Vansha Ramanathan,18,Computer Science,9.1,93
+Ridhi Rao,18,Information Science,7.44,75
+Ira Ramanathan,21,Information Science,8.9,73
+Darsh Sharaf,20,Electronics,8.35,91
+William Raman,19,Information Science,8.33,98
+Agastya Din,22,Electronics,7.06,79
+Aryan Raman,21,Information Science,7.96,90
+Tamanna Krish,21,AI & ML,8.95,94
+Anita Tak,21,AI & ML,9.06,70
+Bhavna Murthy,18,Information Science,9.67,73
+Samaksh Dhar,22,Information Science,9.86,70
+Jalsa Ranganathan,22,Information Science,6.96,78
+Aahana Dyal,22,Information Science,8.92,71
+Lipika Sachdev,19,Information Science,9.54,100
+Balendra Nanda,19,Computer Science,8.13,78
+Naveen Menon,21,Electronics,8.46,100
+Tristan Badal,19,Information Science,8.17,87
+Upasna Sagar,20,Electronics,7.79,84
+Vincent Gola,20,Information Science,7.42,86
+Unni Chokshi,20,Computer Science,6.56,83
+Abeer Mangal,18,AI & ML,9.85,89
+Janani Dutta,22,Electronics,7.73,99
+Jyoti Shere,18,Computer Science,9.34,70
+Amol Khurana,19,AI & ML,7.55,100
+Leela Bera,20,Electronics,6.8,83
+Adya Mistry,22,Information Science,7.93,80
+Chanchal Misra,18,Computer Science,6.89,74
+Neha Lanka,19,Computer Science,9.39,74
+Max Desai,20,Computer Science,9.79,77
+Yashvi Swamy,22,Electronics,6.7,74
+Ekbal Chana,20,Information Science,9.33,93
+Inaya Mani,21,Information Science,9.63,86
+Faris Bala,21,AI & ML,6.12,87
+Andrew Bedi,22,Information Science,9.15,96
+Osha Narayanan,22,Computer Science,7.7,90
+Sudiksha Deo,22,Electronics,8.1,100
+Bishakha Rai,19,Electronics,9.62,82
+Jagat Raja,20,Computer Science,6.68,85
+Amruta Dada,18,Electronics,7.6,93
+Michael Nagarajan,19,AI & ML,6.61,92
+Maanas Narayanan,18,AI & ML,6.6,84
+Zaid Sankar,20,AI & ML,7.26,91
+Rachit Handa,22,Computer Science,8.74,85
+Logan Borra,22,Electronics,6.59,76
+Aadhya Kaur,18,Computer Science,9.17,80
+Netra Pingle,19,Information Science,7.69,100
+Charvi Saxena,19,Electronics,7.7,71
+Krishna Patla,19,AI & ML,8.53,74
+Udyati Badal,19,Computer Science,9.51,76
+Pratyush Chad,19,Information Science,8.11,90
+Yamini Sarkar,20,Computer Science,9.13,88
+Ijaya Bhagat,18,AI & ML,6.21,96
+Girik Chana,22,Electronics,8.8,71
+Chanakya Sabharwal,19,Electronics,7.0,96
+Vedhika Saxena,22,Information Science,6.59,82
+Indrajit Cherian,21,Computer Science,6.64,85
+Kavya Bava,19,AI & ML,6.23,98
+Jonathan Bora,18,AI & ML,7.25,73
+Ekiya Dani,22,AI & ML,6.5,100
+Amaira Sankaran,19,Electronics,6.12,84
+Devansh Kamdar,21,AI & ML,7.0,70
+Jagvi Bhattacharyya,22,Electronics,7.59,74
+Bhavika Saha,21,Electronics,7.29,70
+Chameli Lall,20,Information Science,8.74,75
+Yoshita Parmer,18,Information Science,8.8,90
+Pranit Sule,22,AI & ML,9.23,77
+Chaaya Majumdar,21,Information Science,6.23,95
+Harish Pradhan,20,Computer Science,6.58,85
+Ati Pall,21,Information Science,9.28,89
+Yashodhara Bains,18,AI & ML,7.51,80
+Max Bhattacharyya,18,Information Science,9.68,79
+Urishilla Goswami,20,Electronics,9.93,74
+Laban Nigam,20,AI & ML,9.49,87
+Mason Ghose,19,Electronics,6.34,73
+Upasna Madan,22,Information Science,7.18,85
+Samaksh Dara,22,AI & ML,9.37,79
+Tanish Raju,22,Electronics,7.95,73
+Leena Nori,22,Electronics,7.45,99
+Madhavi Bandi,18,AI & ML,7.38,73
+Viraj Ratti,21,AI & ML,6.01,100
+Anusha Wadhwa,21,AI & ML,6.05,70
+Chakradev Dasgupta,18,Electronics,8.47,87
+Jeremiah Borde,20,Computer Science,6.49,79
+Wazir Iyengar,22,Information Science,8.16,97
+Omya Bal,19,AI & ML,6.59,94
+Kevin Johal,19,Electronics,8.61,80
+Zayan Comar,18,Computer Science,6.33,91
+Libni Dubey,19,Electronics,8.98,94
+Yashawini Goda,18,Information Science,8.53,99
+Rehaan Khalsa,19,Computer Science,8.55,100
+Siddharth Pall,20,Information Science,9.57,91
+Umang Warrior,22,Electronics,7.83,94
+Chatura Lall,18,AI & ML,7.39,73
+Radha Raja,22,Electronics,8.67,91
+Upma Aggarwal,21,Computer Science,7.74,92
+Urmi Agrawal,20,Electronics,7.85,76
+Pranit Lad,20,Information Science,7.34,81
+Yamini Bhagat,19,Electronics,6.04,88
+Advay Agarwal,19,Information Science,6.27,81
+Vrinda Dayal,22,Computer Science,9.84,83
+Dayamai Peri,22,Electronics,7.08,98
+Gayathri Jayaraman,21,Information Science,7.11,86
+Indali Kata,18,Information Science,9.39,81
+Hamsini Rana,18,Computer Science,7.25,86
+Eshana Nadig,18,Computer Science,6.18,93
+Samarth Sethi,20,Electronics,7.7,78
+Zayyan Parekh,21,Electronics,6.35,71
+Jatin Nayar,18,AI & ML,7.93,82
+Deepa Dasgupta,20,Information Science,9.52,73
+Dhriti Chawla,18,AI & ML,9.35,86
+Gopal Viswanathan,22,Information Science,9.0,70
+Sachi Garde,22,AI & ML,6.41,73
+Ethan Memon,20,Computer Science,9.8,72
+Indali Ramaswamy,19,AI & ML,8.66,93
+Warda Handa,20,AI & ML,7.26,85
+Oeshi Arora,19,AI & ML,9.23,95
+Eta Chakrabarti,18,Information Science,8.78,86
+Hema Behl,21,Electronics,6.48,99
+Varsha Sangha,22,Information Science,8.87,84
+Girik Mukherjee,22,Information Science,6.15,83
+Krisha Bajaj,18,Computer Science,8.62,82
+Anya Wali,22,Electronics,6.18,80
+Ranbir Salvi,21,Information Science,6.36,99
+Reva Pradhan,18,Information Science,7.98,87
+Chakrika Varughese,21,Electronics,7.66,94
+Yochana Din,18,Information Science,8.53,74
+Matthew Kata,22,Computer Science,6.99,89
+Kai Bora,18,Information Science,8.39,78
+Darsh Nagar,21,Electronics,6.0,93
+Jagdish Sem,21,Electronics,7.19,74
+Xiti Talwar,22,Computer Science,7.06,78
+Vihaan Apte,22,Electronics,6.69,78
+Adweta Mallick,18,Computer Science,6.61,95
+Adya Ratti,22,Information Science,7.74,92
+Jhalak Kalla,18,AI & ML,7.38,83
+Vrishti Goda,20,Computer Science,8.06,82
+Oviya Dani,22,AI & ML,9.9,99
+Ansh Bhandari,18,AI & ML,6.21,90
+Darpan Basu,21,AI & ML,7.05,93
+Gautam Bahl,20,Computer Science,9.52,74
+Zansi Sastry,19,Information Science,9.99,71
+Meghana Jayaraman,19,Computer Science,8.18,73
+Chandresh Sarraf,18,Information Science,9.8,82
+Amara Kota,22,AI & ML,9.8,85
+Dhriti Bera,21,Computer Science,8.87,85
+Radhika Purohit,18,Computer Science,8.56,78
+Vihaan Manne,18,Electronics,8.5,100
+Damini Sabharwal,19,AI & ML,8.28,86
+Yatin Rout,22,Information Science,8.47,74
+William Chaudhuri,18,Information Science,7.81,72
+Warjas Pathak,20,Computer Science,7.17,96
+Ekbal Pant,19,Electronics,6.47,98
+Yachana Arora,20,Information Science,8.91,71
+Omaja Choudhry,20,Electronics,9.1,92
+Isaiah Varkey,19,Information Science,8.04,92
+Sachi Kapoor,22,Electronics,9.48,90
+Bhavani De,22,Information Science,7.83,84
+Samuel Devi,21,AI & ML,7.48,80
+Ekantika Parmer,19,Information Science,7.36,72
+Damyanti Krish,20,Information Science,8.91,74
+Sarthak Suri,22,Electronics,8.71,70
+Henry Wagle,21,Electronics,9.4,87
+Abdul Dhar,18,Electronics,9.37,74
+Chaitaly Venkatesh,19,Computer Science,6.15,74
+Praneel Rajagopalan,22,Computer Science,9.55,82
+Ucchal Talwar,18,Electronics,6.99,72
+Banjeet Chada,22,Information Science,6.16,74
+Simon Jayaraman,20,Electronics,6.97,99
+Vincent Mann,19,Computer Science,9.06,96
+Girik Subramanian,21,Computer Science,6.66,88
+Logan Golla,20,AI & ML,7.4,77
+Aarna Sen,21,Information Science,8.59,78
+Siya Nori,20,AI & ML,8.32,78
+Chaitanya Mukherjee,18,AI & ML,7.74,94
+Aradhana Bal,20,AI & ML,9.15,82
+Januja Choudhary,22,Electronics,10.0,83
+Unni Bose,19,Electronics,6.79,81
+Tanmayi Ratti,22,Electronics,8.81,82
+Janaki Mander,21,Information Science,8.13,90
+Upma Prakash,18,Computer Science,8.33,95
+Bhavna Mistry,19,Electronics,9.09,73
+Azad Chokshi,18,AI & ML,9.5,90
+Rohan Mittal,19,Computer Science,7.12,91
+Andrew Kari,18,Electronics,9.04,79
+Umang Dua,22,Electronics,8.45,83
+Edhitha Kapadia,20,Electronics,8.87,70
+Yahvi Bedi,21,AI & ML,6.94,79
+Chanakya Dhaliwal,20,Computer Science,8.0,74
+Nitara Sengupta,21,Information Science,7.78,91
+Abhiram Biswas,19,AI & ML,8.76,89
+Saksham Baria,20,Electronics,6.77,89
+Nidhi Gopal,19,AI & ML,6.97,87
+Amrita Sahota,19,Information Science,6.42,92
+Triya Narain,22,Electronics,6.69,79
+Manya Chandran,20,Information Science,9.62,79
+Rehaan Bhatia,22,Electronics,9.62,76
+Yauvani Mukhopadhyay,18,Electronics,6.63,74
+Rachana Dani,22,AI & ML,6.43,70
+Chasmum Nazareth,18,Computer Science,8.31,88
+Tanveer Raval,20,Computer Science,9.45,73
+Rachita Karpe,22,Information Science,7.47,83
+Urmi Bose,21,Computer Science,6.24,93
+Reva Nazareth,18,Electronics,8.62,78
+Bhavani Mangat,18,Electronics,9.82,84
+Raksha Pal,21,Information Science,8.05,78
+Umang Bajwa,19,AI & ML,8.44,74
+Karan Hayer,20,Electronics,8.22,76
+Charan Chopra,21,AI & ML,8.28,87
+Oni Tiwari,18,Electronics,7.87,86
+Upkaar Yogi,20,Information Science,9.76,88
+Azad Setty,21,Information Science,6.49,97
+Balvan Mukherjee,22,Computer Science,6.16,91
+Veer Korpal,21,Computer Science,8.5,86
+Pahal Aurora,19,Computer Science,9.67,73
+Hiral Chandran,21,AI & ML,6.18,71
+Pooja Dani,22,AI & ML,9.39,78
+Vamakshi Sarna,22,AI & ML,6.2,80
+Vansha Varkey,21,Electronics,9.16,88
+Balvan Konda,21,Electronics,8.17,87
+Anita Sheth,22,Information Science,7.47,72
+Watika Rajan,21,Electronics,7.33,95
+Priya Naik,21,Computer Science,6.28,97
+Gabriel Som,20,Information Science,7.54,100
+Banjeet Sarin,18,Computer Science,8.9,93
+Orinder Babu,21,AI & ML,8.41,100
+Damyanti Bhalla,21,Electronics,7.94,88
+Lajita Sidhu,21,Electronics,7.89,78
+Abha Sura,22,Computer Science,8.11,87
+Chaaya Parekh,19,AI & ML,9.3,70
+Simon Chauhan,19,Information Science,7.04,83
+Isaac Divan,18,Information Science,8.43,82
+Mahika Pant,22,Computer Science,8.9,89
+Chanchal Mitra,20,Electronics,6.35,73
+Gagan Gokhale,21,Electronics,9.95,95
+Tamanna Bhavsar,19,AI & ML,8.34,92
+Rehaan Pillay,20,Electronics,8.17,93
+Nisha Chandra,18,Computer Science,6.2,77
+Janya Pandit,22,AI & ML,8.71,84
+Yashodhara Korpal,18,Electronics,9.04,96
+Nirja Mishra,20,Electronics,6.91,97
+Xavier Dey,18,Information Science,8.02,74
+Pushti Luthra,21,Computer Science,6.64,94
+Mekhala Basak,19,Information Science,7.82,88
+Jhalak Munshi,22,Electronics,9.8,98
+Chavvi Vasa,18,Information Science,6.46,97
+Kashvi Shetty,22,Computer Science,9.05,81
+Ryan Modi,19,Information Science,6.01,79
+Neha Ram,22,AI & ML,7.3,88
+Suhani Cherian,19,Information Science,9.2,79
+Keya Devi,20,Electronics,8.88,85
+Tanay Bora,19,AI & ML,7.13,95
+Chandani Bajaj,22,Information Science,6.76,87
+Anita Deshmukh,19,Information Science,8.96,96
+Kai Rajagopal,21,Computer Science,8.01,90
+Amaira Buch,20,AI & ML,7.36,94
+Avi Karnik,22,AI & ML,6.99,76
+Yashodhara Sawhney,22,AI & ML,8.61,87
+Gavin Naik,21,AI & ML,6.39,70
+Aditya Sankar,22,Computer Science,6.17,94
+Abeer Ahluwalia,21,AI & ML,6.46,80
+Aditya Gala,19,Information Science,6.27,86
+Finn Ratti,22,AI & ML,9.11,83
+Adweta Karan,18,AI & ML,9.47,83
+Yashvi Dave,19,Electronics,9.56,88
+Rachita Dyal,21,AI & ML,7.67,90
+Eiravati Madan,18,AI & ML,9.69,72
+Hema Tripathi,21,Computer Science,7.55,91
+Charan Madan,20,Electronics,8.22,90
+Unnati Shah,19,AI & ML,9.07,99
+Ekalinga Kothari,20,Computer Science,8.31,76
+Naksh Rau,21,Computer Science,9.3,90
+Balhaar Nayar,22,Electronics,6.99,75
+Imaran Gandhi,18,Electronics,8.83,91
+Omisha Randhawa,22,Computer Science,8.69,89
+Theodore Goyal,19,Computer Science,6.99,98
+Banjeet Rajan,18,Electronics,8.47,76
+Nitara Dubey,21,Information Science,8.62,72
+Yug Sura,21,AI & ML,7.2,100
+Harish Prakash,18,AI & ML,8.85,87
+Inaya Chana,21,Information Science,7.27,70
+Tejas Yogi,19,Computer Science,7.21,92
+Alexander Bhattacharyya,20,Electronics,9.98,79
+Quincy Kuruvilla,19,Information Science,8.59,100
+Kamala Badami,20,Information Science,8.85,84
+Meera Aurora,21,Information Science,6.7,85
+Harita Aurora,18,Information Science,9.46,98
+Akshay Narayan,21,Information Science,8.12,99
+Matthew Gole,19,Information Science,8.71,77
+Neel Vaidya,18,Information Science,9.19,90
+Ekansh Loke,18,Information Science,6.8,82
+Gopal Soman,18,AI & ML,8.84,78
+Widisha Balakrishnan,22,Information Science,7.32,96
+Amruta Tailor,18,Electronics,6.79,93
+Triya Bali,22,Information Science,6.78,99
+Leena Kamdar,21,Information Science,9.55,72
+Yashoda Atwal,18,AI & ML,9.85,86
+Gaurangi Zacharia,21,Information Science,6.51,98
+Lavanya Borra,20,AI & ML,9.4,81
+Yachana Kakar,18,Electronics,7.51,93
+Zaid Aurora,20,Computer Science,6.25,78
+Watika Raju,19,Electronics,9.48,71
+Ethan Batra,21,AI & ML,6.41,79
+Balhaar Rai,18,Electronics,9.49,77
+Irya Raman,19,Information Science,8.48,95
+Dayamai Virk,19,Information Science,8.27,84
+Gaurav Lad,21,Electronics,9.94,95
+Anvi Edwin,19,Electronics,9.18,80
+Laksh Choudhary,20,Electronics,6.39,86
+Jonathan Mand,19,Information Science,7.46,97
+Qasim Bhasin,19,Computer Science,7.88,82
+Harini Date,21,Electronics,8.59,77
+Yauvani Bose,22,Electronics,6.75,99
+Bhavika Goel,20,Electronics,7.09,75
+Faraj Sagar,18,Information Science,9.24,74
+Jeet Choudhary,20,Computer Science,8.69,100
+Abhiram Chanda,20,AI & ML,8.01,77
+Urvi Doctor,21,Computer Science,9.05,94
+Nathan Varma,19,Computer Science,8.3,92
+Zilmil Manne,22,Information Science,9.89,74
+Theodore Memon,20,AI & ML,6.91,74
+Ekiya Choudhry,21,Computer Science,6.61,95
+Isaiah Edwin,22,Electronics,9.7,100
+Maanas Deep,19,AI & ML,6.39,97
+Harish Dhillon,18,Information Science,9.65,90
+Urvashi Loyal,19,Electronics,9.53,87
+Tejas Sengupta,18,AI & ML,9.86,75
+Dalaja Batra,20,AI & ML,8.27,81
+Andrew Bir,18,Electronics,6.17,94
+Ijaya Choudhary,19,Information Science,9.43,80
+Unnati Prashad,22,Electronics,7.92,75
+Yashawini Chanda,22,Computer Science,8.9,81
+Theodore Mall,22,Information Science,7.28,100
+Yoshita Naidu,19,Computer Science,8.01,85
+Zaitra Mistry,20,AI & ML,8.03,95
+Abeer Srinivas,20,Computer Science,9.82,92
+Jeremiah Sathe,20,Computer Science,7.22,83
+Aradhana Chopra,19,Computer Science,9.9,89
+Krishna Dara,21,Information Science,9.98,99
+Rachana Jhaveri,20,Electronics,10.0,100
+Inaya Khurana,18,Computer Science,7.12,84
+Yash Wali,22,Electronics,8.16,85
+Jagdish Dayal,22,Electronics,8.13,86
+Pratyush Menon,18,AI & ML,9.81,78
+Rayaan Jani,19,Computer Science,6.9,90
+Vivaan Balan,21,Electronics,7.92,79
+Aishani Khare,19,Information Science,7.27,98
+Faraj Tata,21,Computer Science,7.93,75
+Ekantika Sinha,18,AI & ML,6.98,77
+Yug Raval,19,Computer Science,8.72,99
+Nachiket Shenoy,19,Electronics,8.75,84
+Ronith Bajaj,18,Electronics,8.11,79
+Kabir Chand,18,Electronics,9.74,79
+Vincent Natarajan,18,Computer Science,6.79,97
+Joshua Rama,22,Information Science,7.12,98
+Bhavya Kapadia,18,Information Science,9.49,91
+Varenya Gupta,22,AI & ML,6.45,74
+Harini Mutti,18,Electronics,8.24,84
+Charles Jha,18,Computer Science,6.1,90
+Bahadurjit Patel,22,AI & ML,7.46,94
+Max Sagar,21,Computer Science,7.47,83
+Yachana De,22,Computer Science,8.31,91
+Fitan Dua,18,Electronics,6.71,96
+Zansi Bala,20,Computer Science,6.96,92
+Vamakshi Ramesh,21,Information Science,7.72,75
+Panini Bhakta,22,Information Science,7.63,70
+Arya Pant,22,Electronics,9.13,95
+Anamika Chaudhuri,22,Electronics,6.5,84
+Kala Krishnamurthy,19,Electronics,8.43,76
+Devansh Contractor,20,Electronics,9.95,83
+Isha Sachar,19,Computer Science,9.5,77
+Udyati Sunder,22,Information Science,6.33,88
+Naksh Kala,20,AI & ML,6.38,97
+Wyatt Sengupta,19,AI & ML,8.93,82
+Ojasvi Varughese,22,AI & ML,8.6,84
+Vivaan Wadhwa,19,Electronics,6.25,91
+Aradhana Sura,21,AI & ML,9.94,87
+Lakshit Thaker,18,Computer Science,6.64,77
+Charvi Gandhi,22,AI & ML,6.83,73
+Finn Ganguly,20,AI & ML,6.47,100
+Yachana Banik,21,Information Science,8.54,74
+Avi Brahmbhatt,19,Information Science,7.24,82
+Libni Natt,21,AI & ML,7.13,82
+Balvan Sachar,21,Computer Science,8.9,77
+Ronith Goyal,18,Information Science,6.2,74
+Nitesh Raman,18,AI & ML,6.8,80
+Ishwar Ram,19,Electronics,6.36,76
+Logan Chadha,19,Computer Science,7.79,81
+Yauvani Ramanathan,18,AI & ML,9.59,73
+Madhavi Mahal,21,Information Science,9.68,70
+Bhavini Badal,22,AI & ML,7.47,76
+Adya Ahuja,21,Electronics,6.38,91
+Aadi Jha,20,Information Science,9.14,82
+Jonathan Mander,18,Computer Science,7.29,91
+Zansi Dugar,22,AI & ML,8.53,79
+Nilima Khurana,20,AI & ML,7.81,79
+Wishi Bal,21,AI & ML,7.62,98
+Anthony Tara,19,Computer Science,6.54,78
+Isaiah Pant,19,Electronics,7.33,70
+Qabil Raghavan,20,Computer Science,6.49,89
+Laksh Upadhyay,19,Computer Science,6.82,96
+Chanakya Ratti,22,AI & ML,7.1,91
+Dhriti Sagar,22,Computer Science,7.6,70
+Viraj Bhardwaj,20,Computer Science,6.01,97
+Falak Parmer,21,AI & ML,7.19,87
+Adweta Sekhon,18,Electronics,9.58,80
+Lekha Oak,18,AI & ML,7.3,88
+Ikshita Dasgupta,18,AI & ML,7.8,80
+Urmi Khanna,19,AI & ML,6.21,88
+Ikshita Ray,20,Electronics,6.45,89
+Vasatika Bora,22,AI & ML,6.91,83
+William Jayaraman,18,Computer Science,7.11,86
+Darsh Puri,21,Computer Science,9.33,96
+Dayamai Kibe,20,Electronics,7.41,93
+Pallavi Ram,19,AI & ML,6.16,92
+Krishna Bail,21,Information Science,7.54,97
+Shaurya Sama,18,Computer Science,8.33,79
+Aarnav Lalla,21,Electronics,6.24,89
+Omaja Panchal,18,Information Science,7.12,97
+Yatin Roy,19,AI & ML,7.45,94
+Naveen Dara,18,Information Science,7.51,96
+Zarna Amble,20,Computer Science,6.79,100
+Tanveer Soni,18,Computer Science,9.54,71
+Mitali Parmar,18,Information Science,9.28,86
+Dalbir Chandran,18,Information Science,7.06,97
+Ira Tata,20,Information Science,7.33,72
+Wakeeta Rau,18,Information Science,9.43,97
+Chatresh Chakraborty,22,Electronics,7.38,80
+Bachittar Uppal,20,Electronics,9.09,73
+Logan Kurian,22,Computer Science,9.75,90
+Gaurang Amble,18,Information Science,6.7,76
+Frado Ramakrishnan,21,Information Science,6.79,89
+Ekta Srivastava,19,Information Science,6.95,77
+Frado Aurora,19,AI & ML,9.33,72
+Ranbir De,20,Computer Science,6.42,97
+Kamya Misra,20,AI & ML,6.88,70
+Faris Vaidya,19,AI & ML,7.49,88
+Vidhi Luthra,21,Information Science,8.26,78
+Vasudha Nigam,18,AI & ML,7.56,80
+Krisha Rana,22,AI & ML,9.95,95
+Varsha Anne,20,Computer Science,9.95,87
+Aadhya Babu,19,AI & ML,6.9,95
+Irya Mishra,18,Electronics,6.62,91
+Eiravati Pandya,21,Information Science,7.72,79
+Udant Kapoor,22,Information Science,7.91,78
+Caleb Jaggi,18,Electronics,7.52,82
+Chatresh Tata,19,Electronics,9.57,87
+Idika Viswanathan,20,AI & ML,7.05,75
+Harita Jhaveri,19,Information Science,6.53,83
+Ishaan Sandhu,18,Information Science,6.4,81
+Yagnesh Iyer,22,Electronics,6.65,74
+Triveni Hora,21,Information Science,8.64,90
+Alexander Bhardwaj,19,Electronics,8.13,77
+Ria Jain,22,Information Science,8.26,97
+Timothy Tara,21,Electronics,9.19,78
+Gaurika Balasubramanian,18,Computer Science,7.13,73

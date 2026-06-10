@@ -1,0 +1,9 @@
+# ============================================================================
+# AI ALCHEMYHUB - Spam Email Detector Requirements
+# ============================================================================
+# Purpose: Minimal dependencies for beginner NLP classification project
+# ============================================================================
+
+streamlit
+pandas
+scikit-learn

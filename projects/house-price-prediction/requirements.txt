@@ -1,0 +1,21 @@
+===============================================================================
+AI ALCHEMYHUB - REQUIREMENTS FILE
+===============================================================================
+
+PROJECT : House Price Prediction (EDA + Streamlit)
+MODULE  : Day 2 - Machine Learning Foundations
+===============================================================================
+
+# Core data processing libraries
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization (used indirectly via Streamlit charts)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Streamlit application framework
+streamlit>=1.28.0
+
+# Optional (safe for future ML extension)
+scikit-learn>=1.3.0

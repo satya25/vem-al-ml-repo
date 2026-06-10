@@ -1,0 +1,4 @@
+panel
+scikit-learn
+numpy
+matplotlib

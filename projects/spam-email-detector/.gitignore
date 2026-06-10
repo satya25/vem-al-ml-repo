@@ -1,0 +1,46 @@
+# =============================================================================
+# AI ALCHEMYHUB - Spam Email Detector
+# .gitignore
+# =============================================================================
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/
+
+# Jupyter notebooks (not used in this project, but safe to ignore)
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+
+# =============================================================================
+# IMPORTANT NOTE
+# =============================================================================
+# DO NOT IGNORE:
+# - data/spam_emails.csv   (required dataset)
+# - app.py                 (main application)
+# - utils/                 (core logic modules)
+# =============================================================================
+

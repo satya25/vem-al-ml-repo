@@ -1,0 +1,35 @@
+# ============================================================================
+# AI ALCHEMYHUB - Data Exploration EDA Project
+# ============================================================================
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Jupyter (not used but safe)
+.ipynb_checkpoints/
+
